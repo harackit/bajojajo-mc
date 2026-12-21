@@ -1,0 +1,21 @@
+{
+    "item.bajojajo.japko": "Japko",
+    "item.bajojajo.gaminggod_spawn_egg": "Jajo przyzywające Gaminggoda31",
+    "item.bajojajo.greenium_horn_door": "Róg z Greenium",
+    "item.bajojajo.greenium_horn_jiggleballs": "Róg z Greenium",
+    "item.bajojajo.greenium_horn_steel": "Róg z Greenium",
+    "item.bajojajo.greenium_horn_tissue": "Róg z Greenium",
+
+    "tooltip.bajojajo.greenium_horn_door": "§7Door§r",
+    "tooltip.bajojajo.greenium_horn_jiggleballs": "§7Balls§r",
+    "tooltip.bajojajo.greenium_horn_steel": "§7Steel§r",
+    "tooltip.bajojajo.greenium_horn_tissue": "§7Tissue§r",
+
+    "block.bajojajo.greenium_block": "Blok Greenium",
+
+    "entity.bajojajo.gaminggod": "Gaminggod31",
+
+    "sounds.bajojajo.gaminggod_killed": "Gaminggod umiera (huh?!?!?!)",
+    "sounds.bajojajo.gaminggod_attacked": "Gaminggod zaatakowany",
+    "sounds.bajojaj.greenium_horn_used": "Użyty róg z Greenium"
+}

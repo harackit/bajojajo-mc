@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "J": {
+            "item": "bajojajo:japko"
+        },
+        "D": {
+            "tag": "minecraft:doors"
+        }
+    },
+    "pattern": [
+        " J ",
+        "JDJ",
+        " J "
+    ],
+    "result": {
+        "count": 1,
+        "id": "bajojajo:greenium_horn_door"
+    }
+}

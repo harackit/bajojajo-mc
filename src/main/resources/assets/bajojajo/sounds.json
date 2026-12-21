@@ -1,0 +1,38 @@
+{
+    "gaminggod_killed": {
+        "subtitle": "sounds.bajojajo.gaminggod_killed",
+        "sounds": [
+            "bajojajo:gaminggod_killed"
+        ]   
+    },
+    "gaminggod_attacked": {
+        "subtitle": "sounds.bajojajo.gaminggod_attacked",
+        "sounds": [
+            "bajojajo:gaminggod_attacked"
+        ]
+    },
+    "greenium_horn_door": {
+        "subtitle": "sounds.bajojajo.greenium_horn_used",
+        "sounds": [
+            "bajojajo:greenium_horn_door"
+        ]
+    },
+    "greenium_horn_jiggleballs": {
+        "subtitle": "sounds.bajojajo.greenium_horn_used",
+        "sounds": [
+            "bajojajo:greenium_horn_jiggleballs"
+        ]
+    },
+    "greenium_horn_steel": {
+        "subtitle": "sounds.bajojajo.greenium_horn_used",
+        "sounds": [
+            "bajojajo:greenium_horn_steel"
+        ]
+    },
+    "greenium_horn_tissue": {
+        "subtitle": "sounds.bajojajo.greenium_horn_used",
+        "sounds": [
+            "bajojajo:greenium_horn_tissue"
+        ]
+    }
+}

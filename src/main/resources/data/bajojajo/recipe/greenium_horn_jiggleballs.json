@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "J": {
+            "item": "bajojajo:japko"
+        },
+        "E": {
+            "item": "minecraft:egg"
+        }
+    },
+    "pattern": [
+        " J ",
+        "JEJ",
+        " J "
+    ],
+    "result": {
+        "count": 1,
+        "id": "bajojajo:greenium_horn_jiggleballs"
+    }
+}

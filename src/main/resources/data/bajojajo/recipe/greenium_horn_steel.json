@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "J": {
+            "item": "bajojajo:japko"
+        },
+        "I": {
+            "tag": "bajojajo:iron"
+        }
+    },
+    "pattern": [
+        " J ",
+        "JIJ",
+        " J "
+    ],
+    "result": {
+        "count": 1,
+        "id": "bajojajo:greenium_horn_steel"
+    }
+}

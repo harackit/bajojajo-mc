@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "J": {
+            "item": "bajojajo:japko"
+        },
+        "P": {
+            "item": "minecraft:paper"
+        }
+    },
+    "pattern": [
+        " J ",
+        "JPJ",
+        " J "
+    ],
+    "result": {
+        "count": 1,
+        "id": "bajojajo:greenium_horn_tissue"
+    }
+}

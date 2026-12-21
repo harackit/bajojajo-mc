@@ -1,0 +1,12 @@
+{
+    "type": "neoforge:add_spawns",
+    "structures": "#minecraft:village",
+    "spawners": [
+        {
+            "type": "bajojajo:gaminggod",
+            "weight": 100,
+            "minCount": 5.0,
+            "maxCount": 20.0
+        }
+    ]
+}

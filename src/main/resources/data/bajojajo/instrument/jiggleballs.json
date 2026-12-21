@@ -1,0 +1,8 @@
+{
+    "description": {
+        "translate": "instrument.bajojajo.jiggleballs"
+    },
+    "range": 256.0,
+    "sound_event": "bajojajo:greenium_horn_jiggleballs",
+    "use_duration": 55.0
+}

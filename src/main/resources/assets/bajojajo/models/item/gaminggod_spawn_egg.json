@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "bajojajo:item/gaminggod_spawn_egg"
+    }
+}

@@ -1,0 +1,21 @@
+{
+  "item.bajojajo.japko": "Aple",
+  "item.bajojajo.gaminggod_spawn_egg": "Gaminggod31 Spawn Egg",
+  "item.bajojajo.greenium_horn_door": "Greenium Horn",
+  "item.bajojajo.greenium_horn_jiggleballs": "Greenium Horn",
+  "item.bajojajo.greenium_horn_steel": "Greenium Horn",
+  "item.bajojajo.greenium_horn_tissue": "Greenium Horn",
+
+  "tooltip.bajojajo.greenium_horn_door": "§7Door§r",
+  "tooltip.bajojajo.greenium_horn_jiggleballs": "§7Balls§r",
+  "tooltip.bajojajo.greenium_horn_steel": "§7Steel§r",
+  "tooltip.bajojajo.greenium_horn_tissue": "§7Tissue§r",
+
+  "block.bajojajo.greenium_block": "Block of Greenium",
+
+  "entity.bajojajo.gaminggod": "Gaminggod31",
+
+  "sounds.bajojajo.gaminggod_killed": "Gaminggod dies (how???)",
+  "sounds.bajojajo.gaminggod_attacked": "Gaminggod hurt",
+  "sounds.bajojajo.greenium_horn_used": "Greenium horn used"
+}
